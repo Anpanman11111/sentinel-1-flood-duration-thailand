@@ -28,14 +28,32 @@ Secondary aim: To use elevation and rainfall data, together with knowledge of lo
 7. Investigated elevation data and rainfall data to infer the potential drivers behind the observed trend in mean flood duration.
 
 
-## Results
-- The Random Forest classifier achieved OA = 87.3%
-- Flooding was the most persistent in the east and south of the district, mostly coinciding with the low-lying agricultural/bare areas
+## Results and Interpretation
+
+<p align="center">
+  <img src="./outputs/fig_1_duration_map.png" height = "220">
+  <img src="./outputs/fig_2_elevation_map.png" height = "220">
+  <img src="./outputs/fig_3_lc_map.png" height = "220">
+</p>
+
+- The Random Forest classifier achieved **OA = 87.3%**
+
+- Flooding was the most persistent in the east and south of the district, mostly coinciding with the low-lying agricultural/bare areas <br><br>
+
+<p align="center">
+  <img src="./outputs/fig_4_duration_bar_chart.png" width="50%">
+</p>
+
 - Agricultural/bare lands remained flooded the longest on average (17.9 days), followed by vegetated lands (7.9 days), then urban areas (3.5 days)
   - Low soil organic matter percentage and soil compaction around rubber and oil palm plantations could have contributed to the long flood duration in agricultural/bare lands [2, 3, 4, 5]
   - The vegetation in the district consist of mangrove, peat swamp, and evergreen forests [6]. These forests can reduce the observed mean flooded duration by absorbing and storing the floodwater, such that it does not remain as open surface water detectable by SAR [7]. However, this could also lead to underestimation of flood duration for vegetated lands.
-  - Though urban areas contain more impermeable surfaces than vegetation or agricultural/bare land, they remained flooded for the shortest duration. This could be because of the existing drainage systems and active flood clearance efforts.
-- Precipitation peaked in Dec 2016 and remained high through Jan 2017, caused by the northeastern monsoon [8]. This aligns with the flood timeline and suggests that heavy precipitation likely contributed to the flooding.
+  - Though urban areas contain more impermeable surfaces than vegetation or agricultural/bare land, they remained flooded for the shortest duration. This could be because of the existing drainage systems and active flood clearance efforts. <br><br>
+
+<p align="center">
+  <img src="./outputs/fig_5_precipitation_graph.png" width="70%">
+</p>
+
+- Precipitation peaked in Dec 2016 and remained high through Jan 2017, caused by the northeastern monsoon [8]. This aligns with the flood timeline and suggests that heavy precipitation likely contributed to the flooding.<br><br>
 
 Fuller interpretations are provided in the notebook `Sentinel_1_Flood_Duration.ipynb`.
 

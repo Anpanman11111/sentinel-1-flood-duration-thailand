@@ -44,7 +44,7 @@ Secondary aim: To use elevation and rainfall data, together with knowledge of lo
   <img src="./outputs/fig_4_duration_bar_chart.png" width="50%">
 </p>
 
-- Agricultural/bare lands remained flooded the longest on average (17.9 days), followed by vegetated lands (7.9 days), then urban areas (3.5 days)
+- Agricultural/bare lands remained flooded the longest on average (**17.9 days**), followed by vegetated lands (**7.9 days**), then urban areas (**3.5 days**)
   - Low soil organic matter percentage and soil compaction around rubber and oil palm plantations could have contributed to the long flood duration in agricultural/bare lands [2, 3, 4, 5]
   - The vegetation in the district consist of mangrove, peat swamp, and evergreen forests [6]. These forests can reduce the observed mean flooded duration by absorbing and storing the floodwater, such that it does not remain as open surface water detectable by SAR [7]. However, this could also lead to underestimation of flood duration for vegetated lands.
   - Though urban areas contain more impermeable surfaces than vegetation or agricultural/bare land, they remained flooded for the shortest duration. This could be because of the existing drainage systems and active flood clearance efforts. <br><br>

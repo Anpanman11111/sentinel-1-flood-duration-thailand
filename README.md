@@ -23,7 +23,7 @@ Secondary aim: To use elevation and rainfall data, together with knowledge of lo
 2. Trained a randomforest classifier on the Sentinel-1 data composite and flood reference data. Obtained the accuracy metrics.
 3. Applied the trained randomforest classifier on each image remaining in the Sentinel-1 ImageCollection to classify non-flood vs flood pixels.
 4. Calculated the flood duration of each pixel based on how many images it remained flooded for and the known sampling interval of Sentinel-1 data.
-5. Validated the image containing the flood duration data by testing the following: The flood duration band exists in the image, the value range of the pixels is within the expected range, pixels containing non-zero values exist (to test whether flood was detected), and pixel values are multiples of intervals (to check data consistency with the Sentinel-1 revisit interval).
+5. Performed consistency checks by testing the following: The flood duration band exists in the image, the value range of the pixels is within the expected range, pixels containing non-zero values exist (to test whether flood was detected), and pixel values are multiples of intervals (to check data consistency with the Sentinel-1 revisit interval).
 6. Overlaid the flood duration image on land class data and calculated the mean flood duration for each land class.
 7. Investigated elevation data and rainfall data to infer the potential drivers behind the observed trend in mean flood duration.
 
@@ -62,7 +62,9 @@ Fuller interpretations are provided in the notebook `Sentinel_1_Flood_Duration.i
 - The effective temporal sampling for this project was 12 days, meaning that any changes occurring within that time interval were not captured, leading to inaccuracy in estimates of flood timing and duration.
 - The limited time frame means that the mean flooded duration could be underestimated for specific land classes, as they could’ve remained flooded for longer than this project’s scope (ex. some pixels reached the maximum measurable duration of 60 days).
 - All working datasets were sampled at 250 m for ease of computation. However, this does not match the native resolution of the datasets. Resampling causes mixed pixels and blurred boundaries, reducing class-specific interpretability and the accuracy of flood duration of each class.
+- Uncertainty in flood classification propagates into flood duration estimates. False positives and false negatives can lead to overestimation and underestimation of flood duration. Combined with coarse spatial resampling, this uncertainty could shift the estimated class means.
 - Land classes were grouped into only 3 classes for simplicity. This resulted in loss of within-class variability, as each sub-class could have different properties (ex. porosity). As a result, explanations of land cover controls on flood duration remained partly speculative.
+- Floodwater under vegetation or complex urban structures may not be reliably detected using SAR, potentially introducing biases in estimated flood duration in those land classes.
 
 
 ## Tools used
